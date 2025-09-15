@@ -1,0 +1,2 @@
+# WellnessHubAPI
+simulacro parcial
